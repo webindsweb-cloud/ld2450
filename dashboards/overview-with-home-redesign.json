@@ -1,0 +1,542 @@
+{
+  "views": [
+    {
+      "type": "sections",
+      "title": "Home",
+      "path": "home",
+      "icon": "mdi:home-variant",
+      "max_columns": 3,
+      "dense_section_placement": false,
+      "badges": [],
+      "header": {
+        "card": {
+          "type": "markdown",
+          "content": "## Casa\nLuci, presenza e clima a colpo d’occhio."
+        }
+      },
+      "visible": [
+        {
+          "user": "59e68790ab03446ebfde1c369108cdbd"
+        }
+      ],
+      "cards": [],
+      "background": {
+        "opacity": 22,
+        "alignment": "center",
+        "size": "cover",
+        "repeat": "no-repeat",
+        "attachment": "fixed",
+        "image": {
+          "media_content_id": "media-source://media_source/local/buco.jpg",
+          "media_content_type": "image/jpeg",
+          "metadata": {
+            "title": "buco.jpg",
+            "thumbnail": null,
+            "media_class": "image",
+            "children_media_class": null,
+            "navigateIds": [
+              {},
+              {
+                "media_content_type": "app",
+                "media_content_id": "media-source://media_source"
+              }
+            ]
+          }
+        }
+      },
+      "sections": [
+        {
+          "type": "grid",
+          "column_span": 3,
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Oggi",
+              "heading_style": "title",
+              "icon": "mdi:weather-partly-cloudy"
+            },
+            {
+              "type": "weather-forecast",
+              "entity": "weather.forecast_casa",
+              "show_current": true,
+              "show_forecast": true,
+              "forecast_type": "daily",
+              "grid_options": {
+                "columns": 12,
+                "rows": 2
+              }
+            },
+            {
+              "type": "tile",
+              "entity": "person.persona_1",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 4,
+                "rows": 1
+              },
+              "icon": "mdi:account"
+            },
+            {
+              "type": "tile",
+              "entity": "person.persona_2",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 4,
+                "rows": 1
+              },
+              "icon": "mdi:account"
+            },
+            {
+              "type": "tile",
+              "entity": "person.persona_3",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 4,
+                "rows": 1
+              },
+              "icon": "mdi:account"
+            },
+            {
+              "type": "tile",
+              "entity": "vacuum.robot_aspirapolvere",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "name": "Robot",
+              "icon": "mdi:robot-vacuum"
+            },
+            {
+              "type": "tile",
+              "entity": "switch.caldaia",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "name": "Caldaia",
+              "icon": "mdi:water-boiler"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "column_span": 1,
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Fuori",
+              "heading_style": "title",
+              "icon": "mdi:tree-outline"
+            },
+            {
+              "type": "tile",
+              "entity": "light.salotto_2",
+              "vertical": true,
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "grid_options": {
+                "columns": 3,
+                "rows": 2
+              },
+              "name": "Uscita"
+            },
+            {
+              "type": "tile",
+              "entity": "light.sonoff_01minizb_3",
+              "vertical": true,
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "grid_options": {
+                "columns": 3,
+                "rows": 2
+              },
+              "name": "Scale"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "column_span": 1,
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Entrata",
+              "heading_style": "title",
+              "icon": "mdi:door-open"
+            },
+            {
+              "type": "tile",
+              "entity": "light.sonoff_01minizb_4",
+              "vertical": true,
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "grid_options": {
+                "columns": 3,
+                "rows": 2
+              },
+              "name": "LED entrata"
+            },
+            {
+              "type": "tile",
+              "entity": "light.sonoff_01minizb_2",
+              "vertical": true,
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "grid_options": {
+                "columns": 3,
+                "rows": 2
+              },
+              "name": "LED specchio"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "column_span": 1,
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Salotto",
+              "heading_style": "title",
+              "icon": "mdi:sofa"
+            },
+            {
+              "type": "tile",
+              "entity": "light.lsc_smart_a60_spiral",
+              "vertical": true,
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "grid_options": {
+                "columns": 3,
+                "rows": 2
+              },
+              "name": "Salotto 1"
+            },
+            {
+              "type": "tile",
+              "entity": "light.sonoff_01minizb",
+              "vertical": true,
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "grid_options": {
+                "columns": 3,
+                "rows": 2
+              },
+              "name": "LED TV"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.ewelink_ms01_3",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "name": "Movimento",
+              "icon": "mdi:motion-sensor"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "column_span": 1,
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Camera da letto",
+              "heading_style": "title",
+              "icon": "mdi:bed-king-outline"
+            },
+            {
+              "type": "tile",
+              "entity": "light.ewelight_zb_dl01_2",
+              "vertical": true,
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "grid_options": {
+                "columns": 3,
+                "rows": 2
+              },
+              "name": "LED camera"
+            },
+            {
+              "type": "tile",
+              "entity": "light.ewelight_zb_dl01",
+              "vertical": true,
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "grid_options": {
+                "columns": 3,
+                "rows": 2
+              },
+              "name": "LED armadio"
+            },
+            {
+              "type": "tile",
+              "entity": "light.ewelight_zb_dl01_3",
+              "vertical": true,
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "grid_options": {
+                "columns": 3,
+                "rows": 2
+              },
+              "name": "LED PC"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.ewelink_ms01",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "name": "Movimento",
+              "icon": "mdi:motion-sensor"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "column_span": 1,
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Cucina",
+              "heading_style": "title",
+              "icon": "mdi:pot-steam-outline"
+            },
+            {
+              "type": "tile",
+              "entity": "light.uscitaprincipale",
+              "vertical": true,
+              "features_position": "bottom",
+              "features": [
+                {
+                  "type": "light-brightness"
+                }
+              ],
+              "grid_options": {
+                "columns": 3,
+                "rows": 2
+              },
+              "name": "Luce cucina"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.sensore_cucina_3",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "name": "Movimento",
+              "icon": "mdi:motion-sensor"
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "column_span": 1,
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Utility",
+              "heading_style": "title",
+              "icon": "mdi:power-plug"
+            },
+            {
+              "type": "tile",
+              "entity": "button.wake_on_lan_pc",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 6,
+                "rows": 1
+              },
+              "name": "Wake PC",
+              "icon": "mdi:desktop-tower"
+            },
+            {
+              "type": "tile",
+              "entity": "switch.ventole_sopra",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 3,
+                "rows": 1
+              },
+              "name": "Ventole sopra",
+              "icon": "mdi:fan"
+            },
+            {
+              "type": "tile",
+              "entity": "switch.ventola_giu",
+              "vertical": false,
+              "features_position": "bottom",
+              "grid_options": {
+                "columns": 3,
+                "rows": 1
+              },
+              "name": "Ventola giù",
+              "icon": "mdi:fan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sections",
+      "max_columns": 4,
+      "title": "Raspberry Info",
+      "path": "raspberry-info",
+      "icon": "mdi:home-thermometer",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Nuova sezione"
+            },
+            {
+              "type": "tile",
+              "entity": "sensor.system_monitor_disk_free"
+            },
+            {
+              "graph": "line",
+              "type": "sensor",
+              "entity": "sensor.system_monitor_processor_temperature",
+              "detail": 2,
+              "hours_to_show": 24,
+              "limits": {},
+              "grid_options": {
+                "columns": "full",
+                "rows": 3
+              }
+            }
+          ]
+        }
+      ],
+      "visible": [
+        {
+          "user": "59e68790ab03446ebfde1c369108cdbd"
+        }
+      ],
+      "cards": []
+    },
+    {
+      "type": "sections",
+      "max_columns": 4,
+      "icon": "mdi:home-lock",
+      "path": "",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Nuova sezione"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.ewelink_ms01"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.ewelink_ms01_2",
+              "vertical": false,
+              "features_position": "bottom"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.ewelink_ms01_3"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.sensore_cucina_3"
+            }
+          ]
+        }
+      ],
+      "visible": [
+        {
+          "user": "59e68790ab03446ebfde1c369108cdbd"
+        }
+      ],
+      "cards": []
+    },
+    {
+      "type": "panel",
+      "path": "termosifoni",
+      "title": "Termosifoni",
+      "icon": "mdi:home-thermometer-outline",
+      "cards": [
+        {
+          "type": "entities",
+          "entities": [
+            {
+              "entity": "switch.ventole_sopra"
+            },
+            {
+              "entity": "switch.ventola_giu"
+            },
+            {
+              "entity": "switch.caldaia"
+            },
+            {
+              "entity": "switch.sonoff_1000b199b4_4"
+            }
+          ],
+          "state_color": true
+        }
+      ]
+    }
+  ]
+}

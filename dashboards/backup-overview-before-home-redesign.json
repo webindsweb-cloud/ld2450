@@ -1,0 +1,288 @@
+{
+  "views": [
+    {
+      "title": "Home",
+      "badges": [],
+      "header": {},
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Luci Fuori",
+              "heading_style": "title",
+              "icon": "mdi:leaf"
+            },
+            {
+              "type": "entities",
+              "entities": [
+                {
+                  "entity": "light.salotto_2"
+                },
+                {
+                  "entity": "light.sonoff_01minizb_3"
+                }
+              ],
+              "grid_options": {
+                "columns": 12,
+                "rows": 3
+              },
+              "theme": "Frosted Glass"
+            }
+          ],
+          "column_span": 1
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading_style": "title",
+              "heading": "Entrata",
+              "icon": "mdi:door"
+            },
+            {
+              "color": "state",
+              "type": "entities",
+              "entities": [
+                {
+                  "entity": "light.sonoff_01minizb_2"
+                },
+                {
+                  "entity": "light.sonoff_01minizb_4"
+                }
+              ],
+              "grid_options": {
+                "columns": 12,
+                "rows": "auto"
+              },
+              "show_header_toggle": false
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Salotto",
+              "heading_style": "title",
+              "icon": "mdi:television"
+            },
+            {
+              "type": "entities",
+              "entities": [
+                {
+                  "entity": "light.sonoff_01minizb"
+                },
+                {
+                  "entity": "light.lsc_smart_a60_spiral"
+                },
+                {
+                  "entity": "light.lsc_smart_a60_spiral_2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "camera da letto ",
+              "heading_style": "title",
+              "icon": "mdi:bed"
+            },
+            {
+              "type": "entities",
+              "entities": [
+                {
+                  "entity": "light.ewelight_zb_dl01"
+                },
+                {
+                  "entity": "light.ewelight_zb_dl01_2"
+                },
+                {
+                  "entity": "light.ewelight_zb_dl01_3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "cucina",
+              "heading_style": "title",
+              "badges": [],
+              "icon": "mdi:silverware-fork-knife"
+            },
+            {
+              "type": "entities",
+              "entities": [
+                {
+                  "entity": "light.uscitaprincipale"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Wake on LAN 00:00:00:00:00:00"
+            },
+            {
+              "type": "tile",
+              "entity": "button.wake_on_lan_pc"
+            }
+          ]
+        }
+      ],
+      "visible": [
+        {
+          "user": "59e68790ab03446ebfde1c369108cdbd"
+        }
+      ],
+      "cards": [],
+      "type": "sections",
+      "background": {
+        "opacity": 10,
+        "alignment": "center",
+        "size": "cover",
+        "repeat": "repeat",
+        "attachment": "fixed",
+        "image": {
+          "media_content_id": "media-source://media_source/local/buco.jpg",
+          "media_content_type": "image/jpeg",
+          "metadata": {
+            "title": "buco.jpg",
+            "thumbnail": null,
+            "media_class": "image",
+            "children_media_class": null,
+            "navigateIds": [
+              {},
+              {
+                "media_content_type": "app",
+                "media_content_id": "media-source://media_source"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "sections",
+      "max_columns": 4,
+      "title": "Raspberry Info",
+      "path": "raspberry-info",
+      "icon": "mdi:home-thermometer",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Nuova sezione"
+            },
+            {
+              "type": "tile",
+              "entity": "sensor.system_monitor_disk_free"
+            },
+            {
+              "graph": "line",
+              "type": "sensor",
+              "entity": "sensor.system_monitor_processor_temperature",
+              "detail": 2,
+              "hours_to_show": 24,
+              "limits": {},
+              "grid_options": {
+                "columns": "full",
+                "rows": 3
+              }
+            }
+          ]
+        }
+      ],
+      "visible": [
+        {
+          "user": "59e68790ab03446ebfde1c369108cdbd"
+        }
+      ],
+      "cards": []
+    },
+    {
+      "type": "sections",
+      "max_columns": 4,
+      "icon": "mdi:home-lock",
+      "path": "",
+      "sections": [
+        {
+          "type": "grid",
+          "cards": [
+            {
+              "type": "heading",
+              "heading": "Nuova sezione"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.ewelink_ms01"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.ewelink_ms01_2",
+              "vertical": false,
+              "features_position": "bottom"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.ewelink_ms01_3"
+            },
+            {
+              "type": "tile",
+              "entity": "binary_sensor.sensore_cucina_3"
+            }
+          ]
+        }
+      ],
+      "visible": [
+        {
+          "user": "59e68790ab03446ebfde1c369108cdbd"
+        }
+      ],
+      "cards": []
+    },
+    {
+      "type": "panel",
+      "path": "termosifoni",
+      "title": "Termosifoni",
+      "icon": "mdi:home-thermometer-outline",
+      "cards": [
+        {
+          "type": "entities",
+          "entities": [
+            {
+              "entity": "switch.ventole_sopra"
+            },
+            {
+              "entity": "switch.ventola_giu"
+            },
+            {
+              "entity": "switch.caldaia"
+            },
+            {
+              "entity": "switch.sonoff_1000b199b4_4"
+            }
+          ],
+          "state_color": true
+        }
+      ]
+    }
+  ]
+}
