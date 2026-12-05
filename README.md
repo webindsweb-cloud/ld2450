@@ -4,6 +4,8 @@
 
 # LD2450 Zone Editor Card
 
+![LD2450 Zone Editor card](docs/screenshot.png)
+
 Custom Lovelace card for **HLK-LD2450** mmWave presence sensors (e.g. **53l3cu5** / ESPHome *Human Presence Sensor by Zone* on ESP32). It shows a top-down **millimetre** map: grid, sensor at the origin, field-of-view cone, live targets, and draggable zones for detection and exclusion. Zone geometry matches the ESP32_LD2450 firmware (`zone.h`): anchor x/y, width, height, and mounting angle.
 
 ## What the card does
@@ -80,6 +82,8 @@ MIT — see [LICENSE](LICENSE).
 <a id="italiano"></a>
 
 # Card LD2450 Zone Editor
+
+![Card LD2450 Zone Editor](docs/screenshot.png)
 
 Card Lovelace personalizzata per sensori di presenza **HLK-LD2450** (es. **53l3cu5** / ESPHome *Human Presence Sensor by Zone* su ESP32). Mostra una mappa interattiva dall’alto in **millimetri**: griglia, sensore all’origine, cono di campo visivo (FOV), bersagli in tempo reale e rettangoli modificabili per zone di rilevamento ed esclusione. La geometria delle zone segue il firmware ESP32_LD2450 (`zone.h`): ancoraggio x/y, larghezza, altezza e angolo di montaggio.
 
